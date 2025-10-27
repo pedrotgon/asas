@@ -1,0 +1,61 @@
+/*
+  AIDO Theme - Cowboy Bebop Edition
+  Generated for shadcn/ui variable system.
+*/
+
+:root {
+  /* Este é o tema base (claro), mantido como no original para fallback. */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.1450 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.1450 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.1450 0 0);
+  --primary: oklch(0.2050 0 0);
+  --primary-foreground: oklch(0.9850 0 0);
+  --secondary: oklch(0.9700 0 0);
+  --secondary-foreground: oklch(0.2050 0 0);
+  --muted: oklch(0.9700 0 0);
+  --muted-foreground: oklch(0.5560 0 0);
+  --accent: oklch(0.9700 0 0);
+  --accent-foreground: oklch(0.2050 0 0);
+  --destructive: oklch(0.5770 0.2450 27.3250);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.9220 0 0);
+  --input: oklch(0.9220 0 0);
+  --ring: oklch(0.7080 0 0);
+  --radius: 0.5rem;
+}
+ 
+.dark {
+  /* --- Tema Cowboy Bebop aplicado aqui --- */
+  --background: oklch(0.15 0.03 255); /* #0D1B2A - Azul espacial profundo */
+  --foreground: oklch(0.9 0.01 100); /* #E0E1DD - Branco-sujo de monitor antigo */
+  
+  --card: oklch(0.2 0.03 250); /* #1B263B - Azul painel */
+  --card-foreground: oklch(0.9 0.01 100); /* #E0E1DD */
+
+  --popover: oklch(0.2 0.03 250); /* #1B263B */
+  --popover-foreground: oklch(0.9 0.01 100); /* #E0E1DD */
+
+  --primary: oklch(0.85 0.2 85); /* #FFD700 - Dourado/amarelo */
+  --primary-foreground: oklch(0.15 0.03 255); /* #0D1B2A - para contraste no amarelo */
+
+  --secondary: oklch(0.2 0.03 250); /* #1B263B - Azul painel */
+  --secondary-foreground: oklch(0.85 0.2 85); /* #FFD700 - Dourado/amarelo */
+
+  --muted: oklch(0.2 0.03 250); /* #1B263B */
+  --muted-foreground: oklch(0.7 0 0); /* #A9A9A9 - Cinza para texto secundário */
+
+  --accent: oklch(0.85 0.2 85); /* #FFD700 */
+  --accent-foreground: oklch(0.15 0.03 255); /* #0D1B2A */
+
+  --destructive: oklch(0.6 0.2 25); /* #F44336 - Vermelho alerta */
+  --destructive-foreground: oklch(0.9 0.01 100); /* #E0E1DD */
+
+  --border: oklch(0.3 0.03 250); /* #2a3a57 - Borda um pouco mais clara */
+  --input: oklch(0.3 0.03 250); /* #2a3a57 */
+  --ring: oklch(0.85 0.2 85 / 0.8); /* #FFD700 com transparência */
+
+  --radius: 0rem; /* Bordas afiadas, estilo retro */
+}

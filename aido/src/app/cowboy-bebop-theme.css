@@ -1,0 +1,150 @@
+/*
+  Cowboy Bebop Theme for AIDO
+  "I think it's time we blow this scene. Get everybody and the stuff together.
+   Okay, three, two, one, let's jam."
+*/
+
+/* --- :root -> Define a Paleta de Cores --- */
+:root {
+  --bebop-bg: #0D1B2A; /* Azul espacial profundo/quase preto */
+  --bebop-text: #E0E1DD; /* Branco-sujo, como um monitor antigo */
+  --bebop-text-secondary: #A9A9A9; /* Texto mais escuro para informações secundárias */
+  --bebop-accent: #FFD700; /* Dourado/amarelo para destaques */
+  --bebop-action: #F44336; /* Vermelho para botões de ação primários/alertas */
+  --bebop-panel-bg: #1B263B; /* Azul um pouco mais claro para painéis */
+
+  --font-primary: 'Helvetica Neue', 'Arial', sans-serif;
+  --font-mono: 'Courier New', 'monospace';
+}
+
+/* --- Estilos Base & Fundo --- */
+body {
+  background-color: var(--bebop-bg);
+  color: var(--bebop-text);
+  font-family: var(--font-primary);
+  /* Padrão de grade sutil para um toque retro-tech */
+  background-image:
+    radial-gradient(var(--bebop-panel-bg) 1px, transparent 1px),
+    radial-gradient(var(--bebop-panel-bg) 1px, var(--bebop-bg) 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+/* --- Tipografia --- */
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  color: var(--bebop-text);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 5px var(--bebop-accent);
+  animation: flicker 3s infinite alternate;
+}
+
+p {
+  color: var(--bebop-text-secondary);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--bebop-accent);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--bebop-text);
+}
+
+/* --- Componentes --- */
+
+/* Painéis principais (para chat, listas de arquivos, etc.) */
+.bebop-panel {
+  background-color: var(--bebop-panel-bg);
+  border: 1px solid var(--bebop-accent);
+  border-radius: 0; /* Bordas afiadas */
+  box-shadow: 0 0 10px var(--bebop-accent);
+  padding: 1rem;
+}
+
+/* Botões */
+.bebop-button {
+  background-color: transparent;
+  color: var(--bebop-accent);
+  border: 1px solid var(--bebop-accent);
+  padding: 0.5rem 1rem;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 0;
+}
+
+.bebop-button:hover {
+  background-color: var(--bebop-accent);
+  color: var(--bebop-bg);
+  box-shadow: 0 0 15px var(--bebop-accent);
+}
+
+/* Botão de Ação Primário */
+.bebop-button-primary {
+  background-color: var(--bebop-action);
+  color: var(--bebop-text);
+  border-color: var(--bebop-action);
+}
+
+.bebop-button-primary:hover {
+  background-color: var(--bebop-action);
+  box-shadow: 0 0 20px var(--bebop-action);
+}
+
+/* Inputs & Textareas */
+.bebop-input {
+  background-color: var(--bebop-bg);
+  border: 1px solid var(--bebop-text-secondary);
+  color: var(--bebop-text);
+  padding: 0.5rem;
+  font-family: var(--font-mono);
+  border-radius: 0;
+}
+
+.bebop-input:focus {
+  outline: none;
+  border-color: var(--bebop-accent);
+  box-shadow: 0 0 5px var(--bebop-accent);
+}
+
+/* --- Animações --- */
+
+/* Efeito de cintilação para cabeçalhos */
+@keyframes flicker {
+  0%, 100% {
+    text-shadow: 0 0 5px var(--bebop-accent), 0 0 10px var(--bebop-accent);
+    opacity: 1;
+  }
+  50% {
+    text-shadow: 0 0 2px var(--bebop-accent);
+    opacity: 0.8;
+  }
+}
+
+/* --- Específicos do Layout AIDO --- */
+/* Assumindo um layout de 3 colunas */
+.aido-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr 300px;
+  gap: 1rem;
+  height: 100vh;
+  padding: 1rem;
+}
+
+.aido-left-panel,
+.aido-right-panel,
+.aido-chat-panel {
+  /* Aplica estilos de painel */
+  background-color: var(--bebop-panel-bg);
+  border: 1px solid var(--bebop-accent);
+  box-shadow: 0 0 10px var(--bebop-accent);
+  padding: 1rem;
+  overflow-y: auto; /* Para conteúdo rolável */
+}
